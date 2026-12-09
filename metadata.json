@@ -1,0 +1,6 @@
+{
+  "name": "Royal Shine Detailing Studio",
+  "description": "Women-owned 24-hour luxury car detailing, paint correction, and ceramic coating studio in Jinnah Garden, Islamabad, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
